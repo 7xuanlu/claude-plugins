@@ -11,8 +11,8 @@
         "source": "git-subdir",
         "url": "https://github.com/wenlan-app/wenlan.git",
         "path": "plugin",
-        "ref": "v0.23.1",
-        "sha": "02c43b5e6bc2b24367c03ad874365d19653a8adf"
+        "ref": "v0.23.2",
+        "sha": "1288260c2c0ab75df5cc7708d30aaea47fca57f3"
       },
       "description": "Personal AI memory layer for Claude Code — MCP memory plus setup, briefing, capture, recall, distillation, review, forget, and handoff skills.",
       "category": "memory"
